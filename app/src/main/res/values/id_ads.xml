@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="inter_splash_high" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="inter_splash" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="banner_splash" translatable="false">ca-app-pub-3940256099942544/2014213617</string>
+
+    <string name="native_language_high" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_language" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_language_high_click" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_language_click" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+
+    <string name="native_onboarding_1" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_onboarding_full_1" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_onboarding_full_2" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="native_onboarding_4" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+
+    <!-- Placement Ad IDs as specified in plan -->
+    <string name="native_question" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="banner_collap_home" translatable="false">ca-app-pub-3940256099942544/9214589741</string>
+    <string name="inter_home" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="native_home" translatable="false">ca-app-pub-3940256099942544/1044960115</string>
+    <string name="native_download" translatable="false">ca-app-pub-3940256099942544/2247696110</string>
+    <string name="inter_play" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+
+    <string name="resume_open_app" translatable="false">ca-app-pub-3940256099942544/9257395921</string>
+
+    <string name="facebook_app_id" translatable="false">1234</string>
+    <string name="facebook_client_token" translatable="false">5678</string>
+
+
+<!--    <string name="app_id" translatable="false">ca-app-pub-9900730300733887~1466397319</string>-->
+<!--    <string name="inter_splash_high" translatable="false">ca-app-pub-9900730300733887/5675611772</string>-->
+<!--    <string name="inter_splash" translatable="false">ca-app-pub-9900730300733887/1736366767</string>-->
+<!--    <string name="banner_splash" translatable="false">ca-app-pub-9900730300733887/9614856788</string>-->
+
+<!--    <string name="native_language_high" translatable="false">ca-app-pub-9900730300733887/6062624581</string>-->
+<!--    <string name="native_language" translatable="false">ca-app-pub-9900730300733887/1001869592</string>-->
+<!--    <string name="native_language_high_click" translatable="false">ca-app-pub-9900730300733887/3436461240</string>-->
+<!--    <string name="native_language_click" translatable="false">ca-app-pub-9900730300733887/4749542915</string>-->
+
+<!--    <string name="native_onboarding_1" translatable="false">ca-app-pub-9900730300733887/3086600749</string>-->
+<!--    <string name="native_onboarding_full_1" translatable="false">ca-app-pub-9900730300733887/9231713401</string>-->
+<!--    <string name="native_onboarding_full_2" translatable="false">ca-app-pub-9900730300733887/7918631739</string>-->
+<!--    <string name="native_onboarding_4" translatable="false">ca-app-pub-9900730300733887/1773519078</string>-->
+
+<!--    &lt;!&ndash; Placement Ad IDs as specified in plan &ndash;&gt;-->
+<!--    <string name="native_question" translatable="false">ca-app-pub-9900730300733887/7727060045</string>-->
+<!--    <string name="banner_collap_home" translatable="false">ca-app-pub-9900730300733887/2474733364</string>-->
+<!--    <string name="inter_home" translatable="false">ca-app-pub-9900730300733887/6371239636</string>-->
+<!--    <string name="native_home" translatable="false">ca-app-pub-9900730300733887/1829359396</string>-->
+<!--    <string name="native_download" translatable="false">ca-app-pub-9900730300733887/2396722648</string>-->
+<!--    <string name="inter_play" translatable="false">ca-app-pub-9900730300733887/8578600577</string>-->
+
+<!--    <string name="resume_open_app" translatable="false">ca-app-pub-9900730300733887/5904335770</string>-->
+
+<!--    <string name="facebook_app_id" translatable="false">4661459860805067</string>-->
+<!--    <string name="facebook_client_token" translatable="false">22ddb33762cdf57224487c9de4818fbe</string>-->
+
+</resources>

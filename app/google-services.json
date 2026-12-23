@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "363429221106",
+    "project_id": "a510---video-downloader-hd",
+    "storage_bucket": "a510---video-downloader-hd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:363429221106:android:d88eb4c1936b35c118766b",
+        "android_client_info": {
+          "package_name": "com.downloader.videodownload.alldownload"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEjMffGx5kZt0SmB9c4Vj6kVZjuufFVXU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
